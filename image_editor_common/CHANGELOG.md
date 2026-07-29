@@ -1,3 +1,10 @@
+## 1.2.1
+
+ - **FEAT**: migrate the Android build to Built-in Kotlin, dropping the Kotlin Gradle Plugin
+   (KGP). AGP 9 removes support for applying KGP explicitly and Flutter warns that plugins
+   doing so will fail to build. `jvmTarget` moved to the `kotlin.compilerOptions` DSL.
+   Requires Flutter >= 3.44.0.
+
 ## 1.2.0
 
  - **FIX**: error for new sdk.

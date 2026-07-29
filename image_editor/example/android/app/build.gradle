@@ -1,6 +1,5 @@
 plugins {
     id "com.android.application"
-    id "kotlin-android"
     id "dev.flutter.flutter-gradle-plugin"
 }
 
@@ -23,7 +22,7 @@ if (flutterVersionName == null) {
 }
 
 android {
-    def sdkVersion = 35
+    def sdkVersion = 36
     if (project.hasProperty('compileSdk')) {
         compileSdk = sdkVersion
     } else {
@@ -60,10 +59,12 @@ android {
         namespace 'com.fluttercandies.image_editor'
     }
 
-    kotlinOptions {
-        jvmTarget = '1.8'
-    }
+}
 
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_1_8
+    }
 }
 
 flutter {

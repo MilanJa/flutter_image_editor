@@ -1,3 +1,8 @@
+## 1.6.1
+
+ - **FEAT**: require image_editor_common 1.2.1, which migrates the Android build to
+   Built-in Kotlin. Requires Flutter >= 3.44.0.
+
 ## 1.6.0
 
  - **FIX**: error for new sdk.
